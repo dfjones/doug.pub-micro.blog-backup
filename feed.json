@@ -7,6 +7,14 @@
 	"items": [
 		
 			{
+				"id": "http://dfj.micro.blog/2026/12/15/123033.html",
+				
+				"content_html": "<img src=\"uploads/2026/img-0154.jpg\" width=\"453\" height=\"600\" alt=\"\">\n",
+				"content_text": "<img src=\"uploads/2026/img-0154.jpg\" width=\"453\" height=\"600\" alt=\"\">\n",
+				"date_published": "2026-12-15T12:30:33-05:00",
+				"url": "https://doug.pub/2026/12/15/123033.html"
+			},
+			{
 				"id": "http://dfj.micro.blog/2026/12/07/finished-reading-heir-to-the.html",
 				
 				"content_html": "<img src=\"https://cdn.micro.blog/books/9780345528292/cover.jpg\" align=\"left\" class=\"microblog_book\" style=\"max-width: 60px; margin-right: 20px; margin-top: 0px; padding-top: 0px;\">\n<p>Finished reading: <a href=\"https://micro.blog/books/9780345528292\">Heir to the Empire</a> by Timothy Zahn 📚</p>\n",
